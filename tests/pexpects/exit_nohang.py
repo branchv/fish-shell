@@ -74,7 +74,7 @@ for i in range(50):
     elif os.WTERMSIG(status) != signal.SIGTERM:
         error_and_exit(
             "pid %d signal-exited with %d instead of %d (SIGTERM)"
-            % (os.WTERMSIG(status), signal.SIGTERM)
+            % (pid, os.WTERMSIG(status), signal.SIGTERM)
         )
     else:
         # Success!

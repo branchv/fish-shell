@@ -20,7 +20,7 @@ from typing import Union
 import littlecheck
 
 try:
-    import pexpect
+    import pexpect  # noqa: F401
 
     PEXPECT = True
 except ImportError:

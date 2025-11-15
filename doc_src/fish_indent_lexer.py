@@ -7,13 +7,9 @@ from pygments.lexer import Lexer
 from pygments.token import (
     Name,
     Comment,
-    String,
-    Error,
-    Number,
     Operator,
     Other,
     Generic,
-    Whitespace,
     String,
     Text,
     Punctuation,

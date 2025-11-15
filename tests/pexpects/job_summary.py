@@ -2,7 +2,7 @@
 from pexpect_helper import SpawnedProc
 
 sp = SpawnedProc()
-send, sendline, sleep, expect_prompt, expect_re, expect_str = (
+send, sendline, _, expect_prompt, expect_re, expect_str = (
     sp.send,
     sp.sendline,
     sp.sleep,

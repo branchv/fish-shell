@@ -93,7 +93,7 @@ def is_chromeos_garcon():
     # https://source.chromium.org/search?q=garcon-url-handler
     try:
         return "garcon-url-handler" in webbrowser.get().name
-    except:
+    except Exception:
         return False
 
 
@@ -827,13 +827,13 @@ class FishConfigHTTPRequestHandler(SimpleHTTPServer.SimpleHTTPRequestHandler):
                 continue
             # Lines starting with "#" can contain metadata.
             if line.startswith("#"):
-                if not ":" in line:
+                if ":" not in line:
                     continue
                 key, value = line.split(":", maxsplit=1)
                 key = key.strip("# '")
                 value = value.strip(" '\"")
                 # Only use keys we know
-                if not key in ("name", "preferred_background", "url"):
+                if key not in ("name", "preferred_background", "url"):
                     continue
                 if key == "preferred_background":
                     if value not in named_colors and not value.startswith("#"):
@@ -932,11 +932,9 @@ class FishConfigHTTPRequestHandler(SimpleHTTPServer.SimpleHTTPRequestHandler):
 
             # Store the "--preset" value for later
             if comps[1] == "--preset":
-                preset = True
                 # There's possibly a way to do this faster, but it's not important.
                 comps = line.split(" ", 3)[1:]
             elif comps[1] == "--user":
-                preset = False
                 comps = line.split(" ", 3)[1:]
             # Check again if we removed the level.
             if len(comps) != 3:

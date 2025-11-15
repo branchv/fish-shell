@@ -16,7 +16,7 @@ from sphinx.errors import SphinxWarning
 from docutils import nodes
 
 try:
-    import sphinx_markdown_builder
+    import sphinx_markdown_builder  # noqa: F401
 
     extensions = [
         "sphinx_markdown_builder",

@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 from pexpect_helper import SpawnedProc
-from time import sleep
 import os
 import sys
 

@@ -539,7 +539,6 @@ class Deroffer:
                 return False
 
             if reg in self.reg_table:
-                old_s = self.s
                 self.s = self.reg_table[reg]
                 self.text_arg()
                 return True
@@ -797,7 +796,6 @@ class Deroffer:
         return True
 
     def macro_de(self):
-        macro = True
         self.condputs("\n")
         return True
 
@@ -997,7 +995,6 @@ class Deroffer:
             self.condputs("\n")
             return True
         elif s0s1 in ["de"]:
-            macro = True
             self.condputs("\n")
             return True
         elif s0s1 in ["BL", "VL", "AL", "LB", "RL", "ML", "DL"]:
@@ -2051,7 +2048,7 @@ def parse_and_output_man_pages(paths, output_directory, show_progress):
             add_diagnostic("Cannot open " + manpage_path)
         except (KeyboardInterrupt, SystemExit):
             raise
-        except:
+        except Exception:
             add_diagnostic(
                 "Error parsing %s: %s" % (manpage_path, sys.exc_info()[0]),
                 BRIEF_VERBOSE,
