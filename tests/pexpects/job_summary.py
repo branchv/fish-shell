@@ -11,11 +11,11 @@ send, sendline, _, expect_prompt, expect_re, expect_str = (
     sp.expect_str,
 )
 
-from time import sleep
-from subprocess import call
 import os
 import signal
 import sys
+from subprocess import call
+from time import sleep
 
 # Disable under CI - keeps failing because the timing is too tight
 if "CI" in os.environ:

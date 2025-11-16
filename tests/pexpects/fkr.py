@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-from pexpect_helper import SpawnedProc
 import os
 import sys
+
+from pexpect_helper import SpawnedProc
 
 # Disable under CI - keeps failing because the timing is too tight
 if "CI" in os.environ:

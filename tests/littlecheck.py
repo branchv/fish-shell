@@ -2,17 +2,17 @@
 
 """Command line test driver."""
 
-from __future__ import unicode_literals
-from __future__ import print_function
+from __future__ import print_function, unicode_literals
+
 import argparse
 import asyncio
 import datetime
-from difflib import SequenceMatcher
 import io
 import re
 import shlex
 import sys
 import unicodedata
+from difflib import SequenceMatcher
 
 try:
     from itertools import zip_longest

@@ -11,12 +11,12 @@ send, sendline, _, expect_prompt, expect_re, expect_str = (
     sp.expect_str,
 )
 
-from time import sleep
 import os
 import platform
 import signal
 import subprocess
 import sys
+from time import sleep
 
 if "CI" in os.environ and platform.system() in ["Darwin", "FreeBSD"]:
     sys.exit(127)

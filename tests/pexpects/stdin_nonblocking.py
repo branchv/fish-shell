@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # Verify that stdin is properly set to blocking even if a job tweaks it.
-from pexpect_helper import SpawnedProc
 import os
+
+from pexpect_helper import SpawnedProc
 
 sp = SpawnedProc()
 send, sendline, expect_prompt, expect_str, sleep = (

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-from pexpect_helper import SpawnedProc, control
 import os
+
+from pexpect_helper import SpawnedProc, control
 
 env = os.environ.copy()
 env["TERM"] = "not-dumb"

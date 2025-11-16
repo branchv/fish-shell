@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-from pexpect_helper import SpawnedProc
 import os
 import platform
 import sys
+
+from pexpect_helper import SpawnedProc
 
 # Skip on macOS on Github Actions because it's too resource-starved
 # and fails this a lot.

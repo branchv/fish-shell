@@ -3,19 +3,20 @@
 # Example of how to use this:
 # env PATH="/dir/containing/fish/indent/:$PATH" pygmentize -f terminal256 -l /path/to/fish_indent_lexer.py:FishIndentLexer -x ~/test.fish
 
-from pygments.lexer import Lexer
-from pygments.token import (
-    Name,
-    Comment,
-    Operator,
-    Other,
-    Generic,
-    String,
-    Text,
-    Punctuation,
-)
 import re
 import subprocess
+
+from pygments.lexer import Lexer
+from pygments.token import (
+    Comment,
+    Generic,
+    Name,
+    Operator,
+    Other,
+    Punctuation,
+    String,
+    Text,
+)
 
 # A fallback token type.
 DEFAULT = Text

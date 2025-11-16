@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-from pexpect_helper import SpawnedProc
 import os
-import sys
-import signal
 import platform
+import signal
+import sys
+
+from pexpect_helper import SpawnedProc
 
 if "CI" in os.environ and platform.system() in ["Darwin", "FreeBSD"]:
     sys.exit(127)

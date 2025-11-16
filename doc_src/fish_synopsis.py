@@ -3,6 +3,8 @@
 # Example usage:
 # echo 'string match [OPTIONS] [STRING]' | pygmentize -f terminal256 -l doc_src/fish_synopsis.py:FishSynopsisLexer -x
 
+import re
+
 from docutils import nodes
 from pygments.lexer import Lexer
 from pygments.token import (
@@ -12,7 +14,6 @@ from pygments.token import (
     Punctuation,
     Text,
 )
-import re
 from sphinx.directives.code import CodeBlock
 
 

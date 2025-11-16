@@ -6,14 +6,15 @@
 # full list see the documentation:
 # http://www.sphinx-doc.org/en/master/config
 
-from glob import glob
 import os.path
 import subprocess
 import sys
+from glob import glob
 from pathlib import Path
-from sphinx.highlighting import lexers
-from sphinx.errors import SphinxWarning
+
 from docutils import nodes
+from sphinx.errors import SphinxWarning
+from sphinx.highlighting import lexers
 
 try:
     import sphinx_markdown_builder  # noqa: F401

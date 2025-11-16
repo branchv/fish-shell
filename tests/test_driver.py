@@ -1,21 +1,17 @@
 #!/usr/bin/env python3
 import argparse
 import asyncio
-from datetime import datetime
 import os
-from pathlib import Path
 import resource
 import shutil
 import subprocess
 import sys
 import tempfile
-from typing import Optional
+from datetime import datetime
+from pathlib import Path
 
-# TODO(python>3.8): use dict
-from typing import Dict
-
-# TODO(python>3.8): use |
-from typing import Union
+# TODO(python>3.8): use dict, |
+from typing import Dict, Optional, Union
 
 import littlecheck
 

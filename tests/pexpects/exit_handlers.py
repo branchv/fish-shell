@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-from pexpect_helper import SpawnedProc
 import os
 import signal
 import tempfile
+
+from pexpect_helper import SpawnedProc
 
 # Ensure that on-exit handlers run even if we get SIGHUP.
 with tempfile.NamedTemporaryFile(mode="r", encoding="utf8") as tf:

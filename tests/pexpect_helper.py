@@ -21,8 +21,9 @@ import os.path
 import re
 import sys
 import time
-import pexpect
 from signal import Signals
+
+import pexpect
 
 # Default timeout for failing to match.
 TIMEOUT_SECS = 5

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import os
+
 from pexpect_helper import SpawnedProc
 
 # Regression test for #8873.

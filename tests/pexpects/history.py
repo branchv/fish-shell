@@ -11,8 +11,9 @@
 
 # The history function might pipe output through the user's pager. We don't
 # want something like `less` to complicate matters so force the use of `cat`.
-from pexpect_helper import SpawnedProc
 import os
+
+from pexpect_helper import SpawnedProc
 
 env = os.environ.copy()
 env["PAGER"] = "cat"

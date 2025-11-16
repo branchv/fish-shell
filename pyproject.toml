@@ -16,6 +16,7 @@ dev = [
 target-version = "py37"
 
 [tool.ruff.lint]
+extend-select = ["I"]
 ignore = ["E402"]
 
 [tool.uv.sources]

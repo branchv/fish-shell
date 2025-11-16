@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-from pexpect_helper import SpawnedProc
-import sys
-import signal
 import os
+import signal
+import sys
+
+from pexpect_helper import SpawnedProc
 
 sp = SpawnedProc()
 send, sendline, sleep, expect_prompt, expect_re = (
